@@ -155,13 +155,6 @@ a {
 .project-preview { height: 300px; border-radius: 20px; position: relative; overflow: hidden; display: grid; place-items: center; }
 .preview-note { position: absolute; top: 22px; left: 22px; font: 500 16px var(--font-sans); }
 .preview-caption { position: absolute; bottom: 15px; left: 20px; font: 9px var(--font-sans); letter-spacing: .12em; }
-.preview-music { background: #e3daf0; }
-.record-sleeve { width: 165px; height: 165px; background: #7a548d; position: relative; transform: rotate(-9deg) translateX(-22px); padding: 18px; box-shadow: 0 12px 18px #31203b20; }
-.record-sleeve > span { color: #fff4c4; font-size: 24px; font-weight: 700; line-height: 1; position: relative; z-index: 2; }
-.vinyl { position: absolute; width: 158px; height: 158px; top: 4px; left: 85px; border-radius: 50%; background: repeating-radial-gradient(circle, #29252c 0 2px, #39323e 3px 4px); display: grid; place-items: center; }
-.vinyl-label { width: 61px; height: 61px; border-radius: 50%; background: #a9c4a0; display: grid; place-items: center; font: 11px var(--font-sans); text-align: center; }
-.sound-wave { position: absolute; bottom: 45px; right: 24px; display: flex; align-items: center; gap: 4px; height: 58px; }
-.sound-wave i { width: 3px; border-radius: 2px; background: #7a548d; opacity: .65; }
 .preview-sip { background: #dce7f4; }
 .preview-sip .preview-note { max-width: 100px; }
 .sip-phone { width: 141px; height: 250px; background: #fffcf4; border: 5px solid #374c37; border-radius: 24px; transform: rotate(9deg) translate(28px, 6px); padding: 14px 12px; box-shadow: 9px 13px 0 #829c6920; }
@@ -175,16 +168,15 @@ a {
 @media (max-width: 1050px) {
 .project-preview { height: 270px; }
 .preview-note { font-size: 14px; }
-.record-sleeve { transform: scale(.85) rotate(-9deg) translateX(-22px); }
 .sip-phone { transform: scale(.85) rotate(9deg) translate(20px, 6px); }
 }
 @media (max-width: 700px) {
 .project-preview { height: 320px; }
 }
 
-.groundwork-interactive { display: flex; flex-direction: column; }
-.groundwork-preview-viewport { position: relative; width: 100%; flex: 1; min-height: 0; overflow: hidden; }
-.groundwork-preview-viewport iframe { width: 200%; height: 200%; border: 0; transform: scale(.5); transform-origin: top left; background: #fff; }
+.live-preview { display: flex; flex-direction: column; }
+.live-preview-viewport { position: relative; width: 100%; flex: 1; min-height: 0; overflow: hidden; }
+.live-preview-viewport iframe { width: 200%; height: 200%; border: 0; transform: scale(.5); transform-origin: top left; background: #fff; }
 .portfolio-home { width: calc(100% - 96px); max-width: 1320px; padding: 0; margin: 0 auto; }
 .home-header { border-bottom: 1px solid #60348c20; }
 .home-name { align-items: center; gap: 12px; }
@@ -562,15 +554,6 @@ html { scroll-padding-top: 140px; }
 }
 
 .preview-room { background: #eee7f0; }
-.room-plan { position: relative; width: 210px; height: 190px; margin-top: 20px; border: 6px solid #88698e; background: #fcf9f5; transform: rotate(-9deg); box-shadow: 10px 12px 0 #66416915; }
-.room-window { position: absolute; top: -6px; left: 45px; width: 90px; height: 6px; background: #b2ced6; border-inline: 4px solid #fcf9f5; }
-.room-rug { position: absolute; width: 125px; height: 112px; left: 42px; top: 32px; border: 2px solid #d7c7d9; border-radius: 40%; background: #e8dfe9; }
-.room-sofa { position: absolute; left: 14px; top: 32px; width: 48px; height: 112px; padding: 10px 6px; border: 3px solid #749281; border-radius: 10px; background: #a9c4b3; display: flex; flex-direction: column; gap: 4px; }
-.room-sofa i { flex: 1; border: 1px solid #749281; border-radius: 5px; }
-.room-table { position: absolute; left: 93px; top: 66px; width: 48px; height: 64px; border: 3px solid #ba9577; border-radius: 18px; background: #e0c5ac; }
-.room-plant { position: absolute; right: 12px; top: 12px; width: 26px; height: 26px; border: 5px solid #8eab8a; border-radius: 50%; background: #567952; }
-.room-door { position: absolute; bottom: -6px; right: 16px; width: 42px; height: 40px; border: 1px dashed #88698e; border-radius: 100% 0 0; border-bottom: 6px solid #fcf9f5; }
-#projects .project-status { flex-shrink: 0; padding: 5px 11px; border-radius: 999px; background: #eee7f0; color: #664169; font-size: 12px; }
 
 /* Give each project a full row and a comfortable reading width. */
 #projects .project-grid { display: flex; flex-direction: column; gap: 32px; }

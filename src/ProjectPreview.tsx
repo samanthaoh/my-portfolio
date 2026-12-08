@@ -1,17 +1,10 @@
 export default function ProjectPreview({ name }: { name: string }) {
   if (name === "3D Room") return (
-    <div className="project-preview preview-room" role="img" aria-label="Concept illustration of a room layout with furniture. 3D Room is coming soon.">
-      <span className="preview-note">make room for your ideas.</span>
-      <div className="room-plan" aria-hidden="true">
-        <div className="room-window" />
-        <div className="room-rug" />
-        <div className="room-sofa"><i /><i /></div>
-        <div className="room-table" />
-        <div className="room-plant" />
-        <span className="room-door" />
-      </div>
-      <span className="preview-caption">YOUR SPACE, REIMAGINED</span>
-    </div>
+    <LivePreview
+      className="preview-room"
+      url="https://plan-your-3d-room.vercel.app/#home"
+      title="3D Room interactive website preview"
+    />
   )
   if (name === "Sip") return (
     <div className="project-preview preview-sip" role="img" aria-label="Illustrated concept preview of Sip, a café connection app">
@@ -20,24 +13,26 @@ export default function ProjectPreview({ name }: { name: string }) {
       <span className="preview-caption">CAFÉS + COMMUNITY</span>
     </div>
   )
-  if (name === "GroundworkAI") return <GroundworkPreview />
-  return (
-    <div className="project-preview preview-music" role="img" aria-label="Illustration of a vinyl record and music preference waveform">
-      <span className="preview-note">find your next on-repeat.</span><div className="record-sleeve"><span>FOR THE<br />RECORD.</span><div className="vinyl"><div className="vinyl-label">so you<br />might like…</div></div></div><div className="sound-wave">{[12, 24, 38, 20, 48, 32, 58, 28, 42, 18, 32, 52, 24, 38, 16].map((height, i) => <i key={i} style={{ height }} />)}</div><span className="preview-caption">MUSIC × MACHINE LEARNING</span>
-    </div>
+  if (name === "GroundworkAI") return (
+    <LivePreview
+      className="preview-ground"
+      url="https://ground-work-ai.vercel.app/"
+      title="GroundworkAI interactive website preview"
+    />
   )
+  return null
 }
-function GroundworkPreview() {
+function LivePreview({ className, url, title }: { className: string; url: string; title: string }) {
   return (
-    <div className="project-preview preview-ground groundwork-interactive">
-      <div className="groundwork-preview-viewport">
-          <iframe
-            src="https://ground-work-ai.vercel.app/"
-            title="GroundworkAI interactive website preview"
-            sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
-            referrerPolicy="no-referrer"
-            loading="lazy"
-          />
+    <div className={`project-preview ${className} live-preview`}>
+      <div className="live-preview-viewport">
+        <iframe
+          src={url}
+          title={title}
+          sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"
+          referrerPolicy="no-referrer"
+          loading="lazy"
+        />
       </div>
     </div>
   )

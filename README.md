@@ -7,9 +7,8 @@ I've worked on AI agents and retrieval pipelines at **CACI**, software developme
 ## Selected projects
 
 - **[GroundworkAI](https://github.com/jacheun/DubHacks2026)** — A road damage detection app built for DubHacks 2026, combining interactive street imagery with a fine-tuned YOLO11 model.
+- **[3D Room](https://plan-your-3d-room.vercel.app/#home)** — A room-planning app that turns floor plans into furnished 2D and 3D layouts, with real-size furniture, colors, and saved spaces. [Source](https://github.com/samanthaoh/3d-room)
 - **Sip** — A café-based social app with live Firebase data, profile pages, and interactive maps.
-- **Music Rec System** — A song preference predictor using logistic regression and neural networks.
-- **[3D Room](https://github.com/samanthaoh/3d-room)** — In development: a room-planning app for uploading references, arranging furniture in 3D, and saving layouts.
 
 ## Technologies
 
