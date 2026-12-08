@@ -611,3 +611,119 @@ html { scroll-padding-top: 140px; }
   #projects .project-description { font-size: 16px; }
   #projects .project-tagline { font-size: 17px; }
 }
+
+#projects .project-status { flex-shrink: 0; padding: 5px 11px; border-radius: 999px; background: #eee7f0; color: #664169; font-size: 12px; }
+.preview-streetlight { background: #241c2b; }
+.preview-streetlight .streetlight-art { position: absolute; inset: 0; min-height: 0; border: 0; border-radius: 0; }
+.streetlight-art {
+  position: relative;
+  min-height: 320px;
+  border-radius: 18px;
+  border: 1px solid #ffffff14;
+  overflow: hidden;
+  background:
+    radial-gradient(90% 60% at 74% 8%, #f4d58a1f, transparent 70%),
+    linear-gradient(180deg, #3b2a41 0%, #241c2b 100%);
+}
+.streetlight-art::after {
+  content: "";
+  position: absolute;
+  top: 32px;
+  right: 38px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #e9dcf0;
+  box-shadow: -42px 28px 0 -1px #e9dcf066, -90px 10px 0 -2px #e9dcf055;
+  opacity: .8;
+}
+.streetlight-glow {
+  position: absolute;
+  bottom: 54px;
+  left: calc(62% - 191px);
+  width: 240px;
+  height: 170px;
+  background: radial-gradient(ellipse at 50% 0%, #f4d58a3d, #f4d58a0d 55%, transparent 75%);
+  clip-path: polygon(47% 0, 53% 0, 100% 100%, 0 100%);
+}
+.streetlight-post {
+  position: absolute;
+  bottom: 54px;
+  left: 62%;
+  width: 6px;
+  height: 190px;
+  border-radius: 4px 4px 2px 2px;
+  background: linear-gradient(90deg, #8d7494, #d7c8dc 48%, #8d7494);
+}
+.streetlight-post::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  width: 40px;
+  height: 6px;
+  transform: translateX(-50%);
+  border-radius: 4px;
+  background: #a58caa;
+}
+.streetlight-arm {
+  position: absolute;
+  bottom: 241px;
+  left: calc(62% - 74px);
+  width: 80px;
+  height: 6px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #d7c8dc, #8d7494);
+}
+.streetlight-head {
+  position: absolute;
+  bottom: 226px;
+  left: calc(62% - 86px);
+  width: 30px;
+  height: 20px;
+  border-radius: 6px 6px 12px 12px;
+  background: linear-gradient(180deg, #2c2232, #5b4763);
+}
+.streetlight-head::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  bottom: -3px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffe6a8;
+  box-shadow: 0 0 16px 6px #f4d58a66, 0 0 44px 18px #f4d58a2e;
+}
+.streetlight-road {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 54px;
+  background: linear-gradient(180deg, #2b2231, #17131b);
+  border-top: 1px solid #ffffff12;
+}
+.streetlight-road::after {
+  content: "";
+  position: absolute;
+  left: -5%;
+  right: -5%;
+  top: 50%;
+  height: 3px;
+  background: repeating-linear-gradient(90deg, #c8b58a 0 26px, transparent 26px 58px);
+  opacity: .5;
+}
+.streetlight-caption {
+  position: absolute;
+  left: 18px;
+  bottom: 14px;
+  z-index: 2;
+  color: #bda9c2;
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+@media (max-width: 480px) {
+  .streetlight-caption { font-size: 9px; }
+}

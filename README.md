@@ -9,6 +9,7 @@ I've worked on AI agents and retrieval pipelines at **CACI**, software developme
 - **[GroundworkAI](https://github.com/jacheun/DubHacks2026)** — A road damage detection app built for DubHacks 2026, combining interactive street imagery with a fine-tuned YOLO11 model.
 - **[3D Room](https://plan-your-3d-room.vercel.app/#home)** — A room-planning app that turns floor plans into furnished 2D and 3D layouts, with real-size furniture, colors, and saved spaces. [Source](https://github.com/samanthaoh/3d-room)
 - **Sip** — A café-based social app with live Firebase data, profile pages, and interactive maps.
+- **Streetlight** *(coming soon)* — A corridor research workspace for road safety, pairing source-grounded findings with an editable investigation brief.
 
 ## Technologies
 

@@ -6,6 +6,18 @@ export default function ProjectPreview({ name }: { name: string }) {
       title="3D Room interactive website preview"
     />
   )
+  if (name === "Streetlight") return (
+    <div className="project-preview preview-streetlight" role="img" aria-label="Illustration of a streetlight glowing over a road at night">
+      <div className="streetlight-art" aria-hidden="true">
+        <span className="streetlight-glow" />
+        <span className="streetlight-post" />
+        <span className="streetlight-arm" />
+        <span className="streetlight-head" />
+        <span className="streetlight-road" />
+        <span className="streetlight-caption">coming soon</span>
+      </div>
+    </div>
+  )
   if (name === "Sip") return (
     <div className="project-preview preview-sip" role="img" aria-label="Illustrated concept preview of Sip, a café connection app">
       <span className="preview-note">a little more connection.</span>

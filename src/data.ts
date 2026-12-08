@@ -25,6 +25,15 @@ export const projects = [
     github: "#",
     demo: "#",
   },
+  {
+    name: "Streetlight",
+    status: "Coming soon",
+    tagline: "Road safety research, with receipts",
+    desc: "A corridor research workspace for understanding what has already been investigated on a road, what changed, and what remains unresolved. Streetlight pairs source-grounded findings with an editable investigation brief—starting with Blake Lane in Fairfax County, Virginia.",
+    stack: ["Source-grounded answers", "Page-level citations", "Investigation briefs"],
+    github: "#",
+    demo: "#",
+  },
 ]
 
 export const experience = [
