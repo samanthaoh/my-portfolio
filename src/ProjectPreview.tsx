@@ -1,4 +1,9 @@
 export default function ProjectPreview({ name }: { name: string }) {
+  if (name === "Tally") return (
+    <div className="project-preview preview-tally">
+      <img src="/tally-login.png" alt="Tally sign-in screen" />
+    </div>
+  )
   if (name === "3D Room") return (
     <LivePreview
       className="preview-room"

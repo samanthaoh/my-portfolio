@@ -34,6 +34,14 @@ export const projects = [
     github: "#",
     demo: "#",
   },
+  {
+    name: "Tally",
+    status: "Coming soon",
+    tagline: "Education fund tracking for college students",
+    desc: "A native iOS app for students using education funds such as 529 accounts. Tally is designed to organize food and textbook expenses, receipts, and reimbursement details, and show how much of a budget remains. The current prototype includes a splash screen and sign-in flow; authentication and expense tracking are not connected yet.",
+    stack: ["Swift", "SwiftUI", "Xcode"],
+    github: "https://github.com/samanthaoh/tally",
+  },
 ]
 
 export const experience = [

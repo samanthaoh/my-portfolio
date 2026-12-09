@@ -165,6 +165,8 @@ a {
 .sip-place { font-size: 9px; padding: 12px 0; display: flex; justify-content: space-between; }
 .phone-tabs { border-top: 1px solid #d6ddcc; display: flex; justify-content: space-between; font-size: 16px; padding-top: 4px; }
 .preview-ground { background: #c8d0bb; }
+.preview-tally { background: #c5def7; padding: 16px; }
+.preview-tally img { display: block; width: auto; height: 300px; max-width: 100%; max-height: 100%; object-fit: contain; }
 @media (max-width: 1050px) {
 .project-preview { height: 270px; }
 .preview-note { font-size: 14px; }
@@ -570,6 +572,7 @@ html { scroll-padding-top: 140px; }
   overflow: visible;
 }
 #projects .project-preview { height: 320px; min-width: 0; border-radius: 16px; }
+#projects .project-preview.preview-tally { height: 320px; aspect-ratio: auto; }
 #projects .project-copy { display: flex; flex-direction: column; min-width: 0; padding: 0; }
 #projects .project-topline { display: flex; align-items: center; flex-wrap: nowrap; gap: 16px; margin-bottom: 10px; }
 #projects .project-topline h3 { color: var(--accent); font: 400 clamp(26px, 2.6vw, 36px)/1.2 var(--font-sans); letter-spacing: -.02em; }
